@@ -16,7 +16,7 @@ const DATOS = {
   whatsapp:  "443 000 0000",               // 10 dígitos
   correo:    "contacto@elfraile.com.mx",
   ubicacion: "Morelia, Michoacán",                           // ej. "Municipio, Michoacán"
-  horario:   "Lunes a viernes, 9:00 a 19:00"",                           // ej. "Lunes a viernes, 8:00 a 17:00"
+  horario:   "Lunes a viernes, 9:00 a 19:00",                           // ej. "Lunes a viernes, 8:00 a 17:00"
 
   // Redes. Pega aquí la dirección completa de cada perfil.
   facebook:  "https://www.facebook.com/ElFraileMX",
@@ -26,7 +26,7 @@ const DATOS = {
   // "Cualquiera puede responder". Luego pega, en lugar de PENDIENTE y entre
   // los acentos ` `, el enlace del formulario o el código </> completo.
   // PENDIENTE muestra el espacio reservado; vacío (``) lo quita de la página.
-  formularioContacto: `https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Q0WTBp_kmE2NgRDx5pOxjLrpY2YQqCFJibRWwI59VmZUODAzTUVVUDVNVlBLUjlNVFA1RU8ySE9NUy4u,
+  formularioContacto: `https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Q0WTBp_kmE2NgRDx5pOxjLrpY2YQqCFJibRWwI59VmZUODAzTUVVUDVNVlBLUjlNVFA1RU8ySE9NUy4u`,
   formularioQuejas:   `https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Q0WTBp_kmE2NgRDx5pOxjLrpY2YQqCFJibRWwI59VmZUQk9VUDBQM1U0OEo2Q1NWRDlTUFZWVERQUS4u`,
 
   // Fotos. Para usar las tuyas: súbelas a la carpeta img/ y escribe
