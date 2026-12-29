@@ -12,11 +12,11 @@ const DATOS = {
   logo:      "auto",
 
   // Contacto. OJO: el teléfono y el correo son de relleno, pon los reales.
-  telefono:  "443 000 0000",
-  whatsapp:  "443 000 0000",               // 10 dígitos
+  telefono:  "443 324 9480",
+  whatsapp:  "443 117 9425",               // 10 dígitos
   correo:    "contacto@elfraile.com.mx",
   ubicacion: "Morelia, Michoacán",                           // ej. "Municipio, Michoacán"
-  horario:   "Lunes a viernes, 9:00 a 19:00",                           // ej. "Lunes a viernes, 8:00 a 17:00"
+  horario:   "Lunes a viernes, 9:00 a 19:00, sábados de 9:00 a 13:00 horas",                           // ej. "Lunes a viernes, 8:00 a 17:00"
 
   // Redes. Pega aquí la dirección completa de cada perfil.
   facebook:  "https://www.facebook.com/ElFraileMX",
@@ -44,8 +44,8 @@ const DATOS = {
      esa página muestra un letrero de "Borrador".                    */
   aviso: {
     razonSocial:  "Agroproductora El Fraile",                      // nombre legal completo, no el comercial
-    domicilio:    "",                      // calle, número, colonia, C.P., municipio y estado
-    correo:       "",                      // correo para solicitudes de privacidad
+    domicilio:    "Rancho Las Flores S/N, Localidad Las Flores, C.P. 58338, Morelia, Michi",                      // calle, número, colonia, C.P., municipio y estado
+    correo:       "privacidad@elfraile.com.mx",                      // correo para solicitudes de privacidad
     area:         "Administración",        // persona o área que las atiende
     conservacion: "12 meses",              // cuánto guardan los mensajes; confírmalo
     fecha:        "28 de diciembre de 2026"
