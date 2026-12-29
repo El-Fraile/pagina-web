@@ -15,8 +15,8 @@ const DATOS = {
   telefono:  "443 000 0000",
   whatsapp:  "443 000 0000",               // 10 dígitos
   correo:    "contacto@elfraile.com.mx",
-  ubicacion: "",                           // ej. "Municipio, Michoacán"
-  horario:   "",                           // ej. "Lunes a viernes, 8:00 a 17:00"
+  ubicacion: "Morelia, Michoacán",                           // ej. "Municipio, Michoacán"
+  horario:   "Lunes a viernes, 9:00 a 19:00"",                           // ej. "Lunes a viernes, 8:00 a 17:00"
 
   // Redes. Pega aquí la dirección completa de cada perfil.
   facebook:  "https://www.facebook.com/ElFraileMX",
