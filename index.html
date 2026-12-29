@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Composta para tu parcela | Agroproductora Jiménez</title>
+<meta name="description" content="En Agroproductora Jiménez elaboramos composta, te asesoramos sobre cuánto aplicar en tu parcela y ofrecemos servicios de compostaje de residuos orgánicos.">
+<meta property="og:title" content="Una buena cosecha empieza en el suelo">
+<meta property="og:description" content="Conoce nuestra composta y recibe orientación para aplicarla en tu parcela.">
+<meta name="theme-color" content="#314919">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23314919'/%3E%3Cpath d='M16 26V14M16 16c0-5-3-8-9-8 0 5 3 8 9 8zM16 14c0-4 3-7 9-7 0 5-3 7-9 7z' fill='%23D9A441' stroke='%23D9A441' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<header>
+  <a class="nombre" href="#inicio"><span data-campo="nombre">Agroproductora Jiménez</span></a>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menú</button>
+  <nav id="nav">
+    <a href="#beneficios">Beneficios</a>
+    <a href="#analisis">Análisis</a>
+    <a href="#residuos">Residuos</a>
+    <a href="#escribenos">Contacto</a>
+  </nav>
+  <a class="boton" data-red="whatsapp" data-mensaje="composta"><img class="icono-red" alt="" width="24" height="24" src="img/redes/whatsapp.svg"><span>WhatsApp</span></a>
+</header>
+
+<main id="contenido">
+<div class="portada" id="inicio">
+  <div class="portada-texto">
+    <h1>Una buena cosecha empieza en el suelo</h1>
+    <div>
+      <p>En Agroproductora Jiménez elaboramos composta para ayudarte a recuperar la fertilidad de tu tierra. También te orientamos sobre cuánto aplicar según tu cultivo.</p>
+      <div class="acciones">
+        <a class="boton" data-red="whatsapp" data-mensaje="composta"><img class="icono-red" alt="" width="24" height="24" src="img/redes/whatsapp.svg"><span>Consultar por WhatsApp</span></a>
+        <a class="boton linea" href="#analisis">Ver análisis</a>
+      </div>
+    </div>
+  </div>
+  <div class="suelo" id="suelo">
+    <img class="antes" src="img/suelo-cansado.svg" alt="Dibujo de un suelo pálido, agrietado y compactado, con milpa y aguacates débiles y raíces cortas">
+    <img class="despues" src="img/suelo-con-composta.svg" alt="Dibujo de un suelo oscuro y suelto, con humedad, lombrices, raíces extendidas, y milpa de maíz, frijol y calabaza alternada con árboles de aguacate cargados de fruto">
+    <input type="range" id="corte" min="4" max="96" value="45" aria-label="Comparar suelo cansado y suelo con composta">
+    <div class="corte"></div>
+    <span class="rotulo a">Suelo cansado</span>
+    <span class="rotulo b">Con composta</span>
+  </div>
+</div>
+
+<section class="beneficios" id="beneficios">
+  <h2>Beneficios de aplicar composta con regularidad</h2>
+  <ul class="lista">
+    <li><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M6 28q16-6 32 0M6 35q16-6 32 0"/><path class="d" d="M22 24V11M22 16c0-5-3-8-8-8 0 5 3 8 8 8zM22 13c0-4 3-7 8-7 0 5-3 7-8 7z"/></svg><h3>Más materia orgánica</h3><p>La materia orgánica mejora la estructura del suelo y ayuda a retener nutrientes.</p></li>
+    <li><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M7 32a15 15 0 0 1 30 0M7 32h30M12 21l3 3M22 13v5M32 21l-3 3"/><path class="d" d="M22 32l6-9"/></svg><h3>Ayuda a regular la acidez</h3><p>La composta ayuda a estabilizar el pH. Si el suelo es muy ácido, un análisis te indicará si también hace falta aplicar cal.</p></li>
+    <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="16"/><path class="d" d="M14 19q3-4 6 0M24 28q4 3 7-1M27 15h.1M16 28h.1M22 23h.1"/></svg><h3>Microorganismos benéficos</h3><p>Al descomponer la materia orgánica, liberan nutrientes que las plantas pueden aprovechar.</p></li>
+    <li><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 6c7 9 12 14 12 20a12 12 0 0 1-24 0c0-6 5-11 12-20z"/><path class="d" d="M16 27a6 6 0 0 0 6 6"/></svg><h3>Mayor retención de humedad</h3><p>El suelo conserva por más tiempo el agua de lluvia o de riego cerca de las raíces.</p></li>
+    <li><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M6 15h32"/><path class="d" d="M22 7v31M22 20l-8 8M22 20l8 8M22 28l-5 6M22 28l5 6"/></svg><h3>Menos compactación</h3><p>En un suelo más suelto, las raíces pueden crecer con mayor facilidad.</p></li>
+    <li><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 6l14 5v10c0 9-6 14-14 17C14 35 8 30 8 21V11z"/><path class="d" d="M15 22l5 5 9-10"/></svg><h3 id="sanidad-t">Composta bien madurada</h3><p id="sanidad-p">Volteamos la composta y la dejamos madurar antes de llevarla a tu parcela.</p></li>
+  </ul>
+</section>
+
+<section id="analisis">
+  <h2>¿Qué contiene nuestra composta?</h2>
+  <p class="entrada" id="analisis-intro">Consulta los resultados del laboratorio para conocer los nutrientes y las propiedades de la composta.</p>
+  <dl class="ficha" id="ficha"></dl>
+  <div class="tablas" id="tablas"></div>
+  <div class="pie-tabla">
+    <p>Pídenos el reporte completo. Si tienes dudas, te ayudamos a interpretar los resultados.</p>
+    <a class="boton" id="pdf" hidden>Consultar el reporte</a>
+    <a class="boton" id="pedir" data-red="whatsapp" data-mensaje="analisis"><img class="icono-red" alt="" width="24" height="24" src="img/redes/whatsapp.svg"><span>Solicitar el reporte</span></a>
+  </div>
+</section>
+
+<section class="doble parcela">
+  <div class="texto">
+    <h2>¿Cuánta composta conviene aplicar?</h2>
+    <p class="entrada">La cantidad depende de tu cultivo y de las condiciones de tu parcela. Con un análisis de suelo, te ayudamos a calcular cuánta composta aplicar por hectárea.</p>
+    <div class="acciones"><a class="boton" data-red="whatsapp" data-mensaje="asesoria"><img class="icono-red" alt="" width="24" height="24" src="img/redes/whatsapp.svg"><span>Solicitar asesoría</span></a></div>
+  </div>
+  <div class="foto"><img data-foto="fotoParcela" data-respaldo="img/parcela.svg" alt="Dibujo de una parcela con hileras de milpa alternadas con árboles de aguacate"></div>
+</section>
+
+<section class="doble residuos" id="residuos">
+  <div class="foto"><img data-foto="fotoResiduos" data-respaldo="img/pilas.svg" alt="Tierra oscura y suelta"></div>
+  <div class="texto">
+    <h2>Compostaje de lodos y residuos orgánicos</h2>
+    <p class="entrada">Ayudamos a empresas, municipios y productores a transformar sus residuos orgánicos en composta.</p>
+    <ul class="recibe"><li>Lodos</li><li>Residuos agroindustriales</li><li>Restos de poda y jardinería</li></ul>
+    <ol class="pasos">
+      <li><h3>Recepción y registro</h3><p>Revisamos qué tipo de residuo recibimos y registramos su volumen y procedencia.</p></li>
+      <li><h3>Mezcla</h3><p>Lo mezclamos con material de soporte para regular la humedad y facilitar el paso del aire.</p></li>
+      <li><h3>Compostaje</h3><p>Volteamos las pilas y revisamos la temperatura y la humedad durante el proceso.</p></li>
+      <li><h3>Maduración</h3><p>Dejamos que la composta madure y se estabilice.</p></li>
+    </ol>
+    <a class="boton" data-red="whatsapp" data-mensaje="residuos"><img class="icono-red" alt="" width="24" height="24" src="img/redes/whatsapp.svg"><span>Cotizar el compostaje</span></a>
+  </div>
+</section>
+
+<section class="escribenos" id="escribenos">
+  <div class="escribenos-texto">
+    <h2>Escríbenos</h2>
+    <p class="entrada" id="escribenos-intro">Cuéntanos si necesitas una cotización, asesoría para tu parcela o información sobre el servicio de compostaje.</p>
+    <a class="correo" data-correo></a>
+  </div>
+  <div class="formulario" id="formulario"></div>
+  <div class="quejas" data-quejas>
+    <h3>Quejas y sugerencias</h3>
+    <p>Cuéntanos qué pasó o en qué podemos mejorar.</p>
+    <a class="boton" data-abrir-quejas>Enviar una queja o sugerencia</a>
+    <p class="falta-enlace" data-falta-quejas hidden>El formulario de quejas y sugerencias aún no está disponible.</p>
+  </div>
+  <p class="aviso-corto" id="aviso-corto"><span id="aviso-quien">Agroproductora Jiménez</span> usa tu nombre, tus datos de contacto y lo que nos escribas solo para atender tu solicitud, y no pide datos sensibles. Cómo limitar su uso y ejercer tus derechos: <a href="aviso-de-privacidad.html">aviso de privacidad completo</a>.</p>
+</section>
+
+<section class="contacto" id="contacto">
+  <div>
+    <h2>Hablemos de tu parcela</h2>
+    <p class="entrada">Dinos qué cultivas y cuántas hectáreas trabajas. Te orientamos sin compromiso.</p>
+    <a class="tel" id="tel"></a>
+    <ul class="mas" id="mas"></ul>
+  </div>
+  <div class="redes">
+    <a class="boton" data-red="whatsapp" data-mensaje="composta"><img class="icono-red" alt="" width="24" height="24" src="img/redes/whatsapp.svg"><span>Escríbenos por WhatsApp</span></a>
+    <a class="boton linea" data-red="facebook"><img class="icono-red" alt="" width="24" height="24" src="img/redes/facebook.svg"><span>Síguenos en Facebook</span></a>
+    <a class="boton linea" data-red="instagram"><img class="icono-red" alt="" width="24" height="24" src="img/redes/instagram.svg"><span>Síguenos en Instagram</span></a>
+  </div>
+</section>
+</main>
+
+<footer><span>&copy; <span id="anio">2026</span> <span data-campo="nombre">Agroproductora Jiménez</span></span><span class="pie-enlaces"><a data-abrir-quejas>Quejas y sugerencias</a><a href="aviso-de-privacidad.html">Aviso de privacidad</a></span></footer>
+<a class="boton flotante" data-red="whatsapp" data-mensaje="composta"><img class="icono-red" alt="" width="24" height="24" src="img/redes/whatsapp.svg"><span>WhatsApp</span></a>
+
+<script src="datos.js"></script>
+<script src="sitio.js"></script>
+</body>
+</html>
